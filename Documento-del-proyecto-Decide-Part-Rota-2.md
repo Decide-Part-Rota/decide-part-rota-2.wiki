@@ -7,7 +7,7 @@
 | Stockwell Mendoza, Jaime          | 58        | 42          | 444        | 6        | 2          | Bot para listar y realizar votaciones en discord                                                                                                                                                       |
 | Vázquez Monge, Francisco Javier   | 62        | 20          | 366        | 6        | 2          | Implementación de las tecnologías de react, js y css a la interfaz de votación                                                                                                                         |                                                                                                                         |
 
-'* Lo que va entre paréntesis consiste en lo que ha hecho nuestro compañero que al final no se ha subido.
+* Lo que va entre paréntesis consiste en lo que ha hecho nuestro compañero que al final no se ha subido.
 
 # Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
