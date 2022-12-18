@@ -10,10 +10,32 @@
 * Lo que va entre paréntesis consiste en lo que ha hecho nuestro compañero que al final no se ha subido.
 
 En el último commit, Pablo Robledo hizo un revert de la rama de develop, por tanto, usando git fame se puede ver que están todas las líneas de código anotadas para él, aunque los commits si están bien documentados.
+
 Git fame de develop:
 ![Git fame grupo](https://user-images.githubusercontent.com/72874297/208321300-9ce9d935-1f35-4433-a4ba-248fb5023ee4.jpg)
 
 Ahora procedo a subir las imágenes de gitfame para cada miembro de grupo, utilizando la última rama en la que han trabajado, para así se pueda ver sus líneas de código:
+Git fame de Alejandro Gestoso:
+![Git fame alex](https://user-images.githubusercontent.com/72874297/208321448-47e75d69-f045-44ad-a05c-19995cd5a2a4.jpg)
+
+Git fame de Jaime Stockwell:
+![Git fame james](https://user-images.githubusercontent.com/72874297/208321491-b0a4f1c6-424c-419f-bd82-5b0555e10cbf.jpg)
+
+Git fame de Pablo Robledo:
+![Git fame robledo](https://user-images.githubusercontent.com/72874297/208321547-44aabf57-f1a6-469a-acf0-3f4c7cd79d63.jpg)
+
+Git fame de Pablo Sánchez:
+![Git fame pablo](https://user-images.githubusercontent.com/72874297/208321507-2e2a9ecb-8ecf-4612-a544-8f830c901652.jpg)
+
+Git fame de Francisco Vázquez:
+![Git fame vazquez](https://user-images.githubusercontent.com/72874297/208321582-de28e741-6795-404b-8856-23c11ec4d634.jpg)
+
+
+
+
+
+
+
 
 # Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
