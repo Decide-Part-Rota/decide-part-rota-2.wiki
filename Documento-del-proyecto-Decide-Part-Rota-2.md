@@ -1,4 +1,11 @@
 # Indicadores del proyecto
+|       **Miembro del equipo**      | **Horas** | **Commits** | **LoC** | **Test** | **Issues** | **Incremento**                                                                                                                                                                                         |
+|:---------------------------------:|:---------:|-------------|---------|----------|------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Gestoso Torres, Alejandro Manuel  | 60        |             |         | 6        | 3          | Implementación de las tecnologías de react, js y css al apartado de autenticación (login, registro y página de bienvenida)                                                                             |
+| Robledo Campa, Pablo José         | 61        |             |         | 6        | 6          | Implementación de las tecnologías de react, js y css a barra de navegación web responsive, adición de usuarios al censo y vista de votaciones públicas y privadas                                      |
+| Sánchez Valenzuela, Pablo Aurelio | 59        |             |         | 6        | 1          | Intento de imprementacion de workflows, uno de GitHub actions para tests y otro para docker, ninguno subido en github, pero el de testing era funcional ya que otro grupo ya habia hecho el de testing |
+| Stockwell Mendoza, Jaime          | 58        |             |         | 6        | 2          | Bot para listar y realizar votaciones en discord                                                                                                                                                       |
+| Vázquez Monge, Francisco Javier   | 62        |             |         | 6        | 2          | Implementación de las tecnologías de react, js y css a la interfaz de votación                                                                                                                         |
 
 # Integración con otros equipos
 
