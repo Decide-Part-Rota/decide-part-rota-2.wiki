@@ -10,6 +10,7 @@
 * Lo que va entre paréntesis consiste en lo que ha hecho nuestro compañero que al final no se ha subido.
 
 En el último commit, Pablo Robledo hizo un revert de la rama de develop, por tanto, usando git fame se puede ver que están todas las líneas de código anotadas para él, aunque los commits si están bien documentados.
+Git fame de develop:
 ![Git fame grupo](https://user-images.githubusercontent.com/72874297/208321300-9ce9d935-1f35-4433-a4ba-248fb5023ee4.jpg)
 
 Ahora procedo a subir las imágenes de gitfame para cada miembro de grupo, utilizando la última rama en la que han trabajado, para así se pueda ver sus líneas de código:
