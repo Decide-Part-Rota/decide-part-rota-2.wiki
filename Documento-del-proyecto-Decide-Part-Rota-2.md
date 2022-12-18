@@ -51,6 +51,7 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 ## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 
 ## Entorno de desarrollo (800 palabras aproximadamente)
+En cuanto al entorno de desarrollo del proyecto
 
 ## Ejercicio de propuesta de cambio
 
