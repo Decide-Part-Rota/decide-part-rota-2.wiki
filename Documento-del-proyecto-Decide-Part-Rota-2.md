@@ -8,6 +8,10 @@
 | Vázquez Monge, Francisco Javier   | 62        |             |         | 6        | 2          | Implementación de las tecnologías de react, js y css a la interfaz de votación                                                                                                                         |
 
 # Integración con otros equipos
+Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
+* Decide-Part-Rota-1: Posibilidad de crear encuestas públicas, traducción de páginas y el github actions.
+* Decide-Part-Rota-2: Aplicado react, js y css a toda la página, testing en selenium, bot de discord para votaciones.
+* Decide-Part-Rota-3: Creado un servicio de autenticación en la página y la posibilidad de logearte con google, facebook y github.
 
 # Resumen ejecutivo (800 palabras aproximadamente)
 
