@@ -7,14 +7,15 @@
 | Stockwell Mendoza, Jaime          | 58        | 42          | 444        | 6        | 2          | Bot para listar y realizar votaciones en discord                                                                                                                                                       |
 | Vázquez Monge, Francisco Javier   | 62        | 20          | 366        | 6        | 2          | Implementación de las tecnologías de react, js y css a la interfaz de votación                                                                                                                         |                                                                                                                         |
 
-* Lo que va entre paréntesis consiste en lo que ha hecho nuestro compañero que al final no se ha subido.
+*Lo que va entre paréntesis consiste en lo que ha hecho nuestro compañero (Pablo Sánchez) que al final no se ha subido.
 
-En el último commit, Pablo Robledo hizo un revert de la rama de develop, por tanto, usando git fame se puede ver que están todas las líneas de código anotadas para él, aunque los commits si están bien documentados.
+En el último commit, Pablo Robledo tuve que hacer un revert de la rama de develop, por tanto, usando git fame se puede ver que están todas las líneas de código anotadas para él, aunque los commits si están bien documentados.
 
 Git fame de develop:
 ![Git fame grupo](https://user-images.githubusercontent.com/72874297/208321300-9ce9d935-1f35-4433-a4ba-248fb5023ee4.jpg)
 
 Ahora procedo a subir las imágenes de gitfame para cada miembro de grupo, utilizando la última rama en la que han trabajado, para así se pueda ver sus líneas de código:
+
 Git fame de Alejandro Gestoso:
 ![Git fame alex](https://user-images.githubusercontent.com/72874297/208321448-47e75d69-f045-44ad-a05c-19995cd5a2a4.jpg)
 
@@ -30,11 +31,7 @@ Git fame de Pablo Sánchez:
 Git fame de Francisco Vázquez:
 ![Git fame vazquez](https://user-images.githubusercontent.com/72874297/208321582-de28e741-6795-404b-8856-23c11ec4d634.jpg)
 
-
-
-
-
-
+*En cada git fame salvo en el de Alejandro Gestoso, en el resto de compañeros pueden aparecer con varios nombres, por ejemplo, su nombre y su uvus y cosas del estilo.
 
 
 # Integración con otros equipos
@@ -51,7 +48,6 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 ## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 
 ## Entorno de desarrollo (800 palabras aproximadamente)
-En cuanto al entorno de desarrollo del proyecto
 
 ## Ejercicio de propuesta de cambio
 
