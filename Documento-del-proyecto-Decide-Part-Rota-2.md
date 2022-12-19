@@ -76,11 +76,36 @@ En el caso de que se quiera introducir un cambio en el proyecto debemos seguir l
 4. Desarrollo del incremento funcional dentro la rama de la feature.
 5. Commitear el cambio realizado utilizando la plantilla propuesta, siendo esta:
 
-	<type>: <description>
-	[optional body]
-	Tipos de <type>: Fix, feat, test
-	<description>: Resumen corto y útil sobre el trabajo realizado en el commit
-	<body>: Una descripción más en detalle de la nueva funcionalidad
+		[type]: [description]
+		[optional body]
+		Tipos de [type]: Fix, feat, test
+		[description]: Resumen corto y útil sobre el trabajo realizado en el commit
+		[body]: Una descripción más en detalle de la nueva funcionalidad
+
+6. Creación de Pull Request para el traslado de los cambios desde la rama de feature hasta la rama develop, la Pull Request debe seguir la plantilla escogida siendo esta:
+
+		Título: Rota2-ZZZ (ZZZ es el número de la pr)
+		Descripción: 
+			Descripción de la funcionalidad implementada
+			Resumen de los cambios introducidos y el impacto que pueda tener en otros módulos
+			Listado de los cambios introducidos
+			Notas Adicionales (Opcional)	
+
+7. Revisión de los cambios por parte de un compañero e introducción de los mismo en develop. Para la revisión el encargado verá que el workflow especificado se complete correctamente, incluyendo esto los test.  Adicionalmente este también probará personalmente que la funcionalidad funciona.
+
+8. Creación de Pull Request a la rama principal una vez todas las funcionalidades se acaben utilizando la misma plantilla que la presentada en el paso 6
+
+9. Aceptación de la Pull Request tras su comprobación
+
+10. Creación de una Pull Request para la rama develop del fork principal siguiendo la plantilla descrita en el paso 6
+
+11. Comprobación de los cambios introducidos por miembros de los otros subgrupos	 y Posterior rechazo o aceptación
+
+12. Creación de una Pull Request para trasladar los cambios de la rama develop a la rama principal (main) del fork principal
+
+13. Comprobación de la Pull Request descrita en paso 12 por parte de los miembros de todos los grupos
+
+14. Aceptación de dicha Pull Request y creación automatizada de la imagen de Docker por medio de GithubActions. 
 
 
 
