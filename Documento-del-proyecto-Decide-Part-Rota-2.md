@@ -48,6 +48,28 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 ## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 
 ## Entorno de desarrollo (800 palabras aproximadamente)
+Entrando en el tema del entorno de desarrollo del proyecto, en primer lugar, cabe decir que todos y cada uno de los integrantes del grupo hemos usado el mismo entorno de desarrollo ya que, obviamente, hemos contribuido a la misma aplicación, por tanto tenemos que disponer de todas las herramientas para poder ejecutar correctamente el proyecto.
+Todos los miembros del equipo hemos usado Visual Studio Code, ya que, aparte de ser el IDE recomendado por la asignatura, es en el que más cómodo trabajamos cada uno.
+
+Para poder usar usar la aplicación en local en primer lugar es necesario clonar el repositorio con el comando ‘git clone’, seguido de la url del repositorio. A continuación, para que funcione todo el entorno del proyecto, es necesario realizar la instalación de todos los requerimientos del proyecto, los cuales se encuentran en el archivo requirements.txt. Para instalarlo es tan simple como ejecutar el comando ‘pip install -r requirements.txt’ en el directorio donde se encuentra este archivo, por supuesto.
+A continuación, para realizar la creación de una base de datos en postgres, es necesario realizar los comandos que nos han sido proporcionados por parte de los profesores de la asignatura: 
+‘sudo su - postgres’ para inicializar el entorno de postgres
+‘psql -c “create user deide with password ‘decide’”’ para crear un usuario.
+‘psql -c “create database decide owner decide’ para crear la base de datos
+
+Una vez que ya se ha creado la base de datos y el usuario con permisos para acceder a ella es necesario realizar algunos ajustes en el archivo local_settings.py, que se encuentra en la carpeta raíz del proyecto, con los datos tanto de la base de datos como del usuario creados.
+
+Una vez que estos pasos anteriores han sido realizados y no hay problemas se puede desplegar la aplicación. Para ello hay que lanzar en primer lugar 3 comandos, para que se realicen las migraciones del proyecto y se lance:
+‘./manage.py makemigrations’
+‘./manage.py migrate’
+‘./manage.py runserver’
+Tras esto, el sistema debería estar corriendo y podemos acceder a él mediante la url que aparece en la propia consola de comandos, o localhost:8000.
+
+Por otra parte, para ejecutar el proyecto con docker, el principal de los 3 grupos que estamos trabajando en conjunto, se puede hacer de dos formas distintas. Por una parte, tras situarse en la carpeta de docker del proyecto, ejecutar el comando ‘docker compose up’, y tras haberse creado las imágenes, lanzar los contenedores. Así, se puede acceder mediante la misma url que antes, en localhost:8000. Si, en otro caso, se quiere entrar en un contenedor activo, simplemente es necesario realizar el comando ‘docker exec -it nombre /bin/bash’.
+Por otra parte, se puede lanzar tras descargarse las imagenes que están subidas al repositorio remoto de DockerHub (https://hub.docker.com/repository/docker/decidepartrota/decide_part_rota), con ‘docker pull decidepartrota/decide_part_rota, y cambiando los tags correspondientes a decide_web, decide_nginx y decide_postgres, y ejecutarlas con ‘docker run’.
+
+Por último, si se desea usar vagrant, basta con, tras acceder a la carpeta de vagrant del proyecto, ejecutar el comando ‘vagrant up’, y accediendo a la misma url que ya se ha comentado anteriormente, localhost:8000. También se puede acceder al interior de la máquina virtual mediante el comando ‘vagrant ssh’. Por último, para pararla, simplemente es necesario realizar el comando ‘vagrant halt’.
+
 
 ## Ejercicio de propuesta de cambio
 En el caso de que se quiera introducir un cambio en el proyecto debemos seguir los paso enumerados a continuación:
