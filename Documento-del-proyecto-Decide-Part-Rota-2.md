@@ -68,6 +68,33 @@ Estas funcionalidades han sido todas las implementadas en el código final por e
 
 
 ## Descripción del sistema
+Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico y hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de los subsistemas. Habrá una sección que enumera explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
+
+La aplicación de decide es un proyecto organizado en varios paquetes o módulos interconectados. Estos incluyen: Autenticación, cabina, censo, visualización y votación.
+
+Cada uno de estos módulos presta funcionalidades al resto de manera limitada, en nuestro proyecto, se ha estado trabajando con los módulos de autenticación, censo y cabina.
+
+El módulo de autenticación ha añadido funcionalidades como añadir cuenta de discord o facebook así como vinculación con servicios de google. Esto nos ha repercutido en la capacidad de vincular un bot de discord con la aplicación capaz de ver las votaciones disponibles (públicas por motivos de seguridad) en un listado, eligiendo una de estas por un el ID de la votación y dar una respuesta con emoticonos de reacciones al mensaje que nos proporciona.
+
+Adicionalmente este módulo ha sido instrumental a censo para preparar las susodichas votaciones públicas, para las que un usuario puede añadirse a sí mismo al censo de la votación. En este tipo de votaciones hace falta estar logueado, pero dadas sus características diferentes a las votaciones standard hemos decidido que sería conveniente preparar una pestaña a parte en la que estas fueran listadas a la que hemos llamado “boothList.html” y hemos diferenciado el listado de las votaciones standard o “privadas” dándoles una lista propia también llamada “boothListPrivate.html”. Ambas listas pueden ser encontradas en la ruta decide/booth/templates/booth
+
+Por parte del grupo de censo nos hemos coordinado para habilitar las votaciones públicas que ya se había mencionado en el párrafo anterior, ellos han sido los encargados de traducir también al inglés la página, así como también han sido los desarrolladores de los workflows de github actions de testing/codacy y despliegue que al final han formado parte del proyecto Part Rota general.
+
+Por nuestra parte también se han incluido vistas como un nuevo login y registro que entraría en contacto con el módulo de autenticación, las listas de votaciones que incluyen las que hemos mencionado públicas y por lo tanto están conectadas con el módulo de censo y de manera más independiente tenemos también una vista nueva de la votación en sí. Todo nuestro código de frontend ha sido testeado por diversas pruebas de selenium en las que hemos aplicado conocimientos de las prácticas para adaptar los autogenerados por la extensión de navegador al framework de django.
+
+En una enumeración más directa de las tareas completadas por el equipo para el incremento funcional de la aplicación en el sector de cabina se han llevado a cabo las siguientes:
+* Implementación de una nueva barra de navegación para la página elaborada en react
+* Utilización de css para adaptar el estilo de la página
+* Creación de la lista de votaciones privadas de la aplicación
+* Creación de la lista de votaciones públicas de la aplicación
+* Implementación de react para adaptar el login de la página
+* Implementación de react para adaptar el sign up de la página
+* Implementación de react para adaptar la página de cabina de la aplicación
+* Creación de un bot de discord capaz de leer las listas de votaciones y que puede votar en ellas si una cuenta válida está vinculada al mismo.
+* Testeo de todas y cada una de las vistas nuevas o retocadas del frontend de la página que se han contemplado en el incremento planteado por el equipo
+
+También se contemplaba la compleción del workflow de github actions del proyecto, pero debido a problemas con el mismo y falta de comunicación con los otros grupos era una tarea que se estaba haciendo en duplicado. Esta tarea se dejó de lado por este motivo para evitar trabajo desperdiciado.
+
 
 ## Visión global del proceso de desarrollo
 De cara al proceso de desarrollo, es de funcionaría de la siguiente manera. Uno de los subgrupos del Part desea que el Rota2 desarrolle una funcionalidad relacionada con la cabina. En este caso el miembro de este hipotético subgrupo debería de desplazarse hasta la pestaña de issues del fork principal de la organización. Una vez dentro éste deberá crear una issue siguiendo la plantilla propuesta para seguir dentro de la organización.
