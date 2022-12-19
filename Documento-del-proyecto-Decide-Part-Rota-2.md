@@ -21,8 +21,9 @@ Git fame de Alejandro Manuel Gestoso Torres (Alejandro Gestoso):
 
 Git fame de Pablo José Robledo Campa (Pablo José Robledo Campa y Pablo Jose Robledo Campa ):
 ![Git fame robledo](https://user-images.githubusercontent.com/72874297/208321547-44aabf57-f1a6-469a-acf0-3f4c7cd79d63.jpg)
+A este compañero hay que reducirle 80 líneas de código (en la tabla presentada ya se le han quitado) debido a que el usuario experimentó un problema mergeando código con un compañero de otro subgrupo de Rota, así que tuvo que resubirlas manualmente él, pero la autoría de esas líneas le pertenece a ese otro compañero.
 
-Git fame de Pablo Aurelio Sánchez Valenzuela (Pablosancval y ):
+Git fame de Pablo Aurelio Sánchez Valenzuela (Pablosancval):
 ![Git fame pablo](https://user-images.githubusercontent.com/72874297/208321507-2e2a9ecb-8ecf-4612-a544-8f830c901652.jpg)
 
 Git fame de Jaime Stockwell Mendoza (jstockwell y James Stockwell Mendoza):
