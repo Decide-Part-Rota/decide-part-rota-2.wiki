@@ -62,7 +62,7 @@ Hablando un poco más en detalle sobre qué ha desarrollado este grupo en concre
 * Dentro de la votación, se podrá ver tanto el título de la votación, como la descripción de la misma, y si iniciaste sesión, se podrán seleccionar las opciones para votar, y en caso de que no se esté logeado, aparecerá una pequeña pantalla de login.
 * También hemos implementado un bot de Discord, el cual podrá listar todas las votaciones (tanto públicas cómo privadas) que dicho usuario tenga acceso y podrá obtener una en concreto para poder votar mediante el envío de un emoji hacia dicho bot.
 
-Estas funcionalidades han sido todas las implementadas en el código final por el grupo Rota-2, que ya se explicarán en mayor detalle en los siguientes apartados a posteriori.
+Estas funcionalidades han sido todas las implementadas en el código final por el grupo Rota-2, que ya se explicarán en mayor detalle en los siguientes apartados.
 
 
 ## Descripción del sistema (1.500 palabras aproximadamente)
