@@ -50,5 +50,43 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 ## Entorno de desarrollo (800 palabras aproximadamente)
 
 ## Ejercicio de propuesta de cambio
+En el caso de que se quiera introducir un cambio en el proyecto debemos seguir los paso enumerados a continuación:
+1. Creación de la Issue en el fork específico del grupo ya sea en el del grupo 2  o en el principal para los otros.
+
+		Título: Rota2-XXX (Siendo XXX el número de issue que le corresponda)
+		Tags: 
+			Tipo: Bug,Question, Enhancement
+			Prioridad: Low, Medium, Urgent
+		Descripción a utilizar atendiendo al tipo de Issue:
+			Tipo Bug:
+				Entorno en el que se provoca el error
+				Descripción del error
+				Pasos para replicar dicho error
+				Posibles soluciones a intentar (opcional)
+			Tipo Question:
+				Contexto de la pregunta
+				Enunciado de la pregunta
+			Tipo Enhancement:
+				Descripción de la nueva Funcionalidad
+				Módulos Afectados
+				Cambios introducidos 
+
+2. Adición de la Issue al Tablero Kanban y posterior asignación de la tarea a un miembro del equipo
+3. Desplazamiento de la tarea en Tablero de Kanban a “In Progress” y creación de una rama de feature desde develop utilizando como nombre de la rama el título de la Issue, es decir Rota2-XXX.
+4. Desarrollo del incremento funcional dentro la rama de la feature.
+5. Commitear el cambio realizado utilizando la plantilla propuesta, siendo esta:
+
+	<type>: <description>
+	[optional body]
+	Tipos de <type>: Fix, feat, test
+	<description>: Resumen corto y útil sobre el trabajo realizado en el commit
+	<body>: Una descripción más en detalle de la nueva funcionalidad
+
+
 
 ## Conclusiones y trabajo futuro
+Durante el desarrollo de este trabajo han acontecido múltiples problemas tales como falta de tiempo, mala comunicación entre algunos subgrupos de trabajo y, por supuesto, múltiples problemas relacionados con la configuración del proyecto. Para afrontar estos desafíos el equipo de desarrollo ha tenido que invertir mucho tiempo y esfuerzo, lo cual bajo nuestro punto de vista, ha resultado en un incremento útil sobre el código base de la aplicación. 
+
+No obstante, de cara a futuros proyectos de este calibre el equipo de trabajo tiene como objetivo con mejor con un entendimiento de la estructura del proyecto y las tecnologías que este implementa, así como la creación de una estrategia de ramificación útil que permita trabajar sin que se cree  cuello de botella. Estos dos cambios deberían de resolver casi en su totalidad todos los problemas presentados en este desarrollo y por ello se tomarán muy en cuenta.
+
+A pesar de los problemas encontrados el equipo considera fructífero el desarrollo acontecido, dado que se han aprendido múltiples lecciones sobre el desarrollo de proyectos software a una mayor escala. Por ello creemos que aunque se necesitan corregir ciertos aspectos tales como la planificación del tiempo, ha sido un desarrollo que realmente ha sido útil para nuestro desarrollo 
