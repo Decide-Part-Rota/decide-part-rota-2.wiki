@@ -41,6 +41,28 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 * Decide-Part-Rota-3: Creado un servicio de autenticación en la página y la posibilidad de logearte con google, facebook y github.
 
 # Resumen ejecutivo (800 palabras aproximadamente)
+En este proyecto se ha decidido trabajar en la mejora de la plataforma de votaciones decide junto con un par de grupos, formando el grupo Decide-Part-Rota. Este proyecto se trata de forma modular, es decir, que cada grupo se encarga de un módulo diferente que tendrá de cohesionarse con los otros 2, siendo nosotros el grupo Decide-Part-rota-2, que sería el encargado del módulo de cabina de votaciones. Los otros grupos serían Decide-Part-rota-1, que se encargaría del módulo de Censo y Decide-Part-rota-3, que se encargarían del módulo de Autenticación.
+
+Nuestras tareas como módulo de Cabina consistieron en hacer un bot de Discord para poder votar en diversas votaciones mediante emojis y encargarnos de todo el apartado visual de la página, mediante tecnologías de React, JS y CSS.
+
+Para este proyecto, a parte de las tecnologías implementadas habladas anteriormente, se ha utilizado el framework Django de Python y HTML para las vistas básicas de las páginas.
+
+La cooperación con otros grupos ha consistido en peticiones entre los mismos para que hagan funcionalidades que nosotros necesitaríamos para luego desarrollar nuestras partes del trabajo. Algunas de las funcionalidades son las siguientes:
+* Para los compañeros de censo (grupo Decide-Part-Rota-1): Se les ha encomendado la tarea de traducir toda la aplicación y que nos permitan la posibilidad de crear votaciones públicas, este grupo también se encargó de hacer tareas de GitHub Actions.
+* Para los compañeros de autenticación (grupo Decide-Part-Rota-3): Se les encomendó la tarea de que se permita hacer login en diferentes plataformas, por ejemplo, Google, Facebook y GitHub. Este grupo se encargó de hacer todo el apartado de lógica interna de las autenticaciones con dichos servicios.
+
+Como fruto del esfuerzo de ambos grupos junto con el nuestro, hemos podido alterar la interfaz del proyecto Decide original con un rediseño nuevo que permite una apariencia con diversos colores y formas, dando una sensación de una página con una estética renovada, agradable y, sobre todo, profesional.
+
+Hablando un poco más en detalle sobre qué ha desarrollado este grupo en concreto y cual ha sido su incremento sobre la aplicación de Decide original, el grupo ha realizado las siguientes tareas:
+
+* Se ha rediseñado la interfaz del apartado de login, creando, a partir del HTML básico una nueva versión que usa React y JS, dónde el formulario para iniciar sesión queda insertado en el propio HTML usando JS. A partir de esta página de inicio de sesión, se puede hacer login también desde Google, Facebook y GitHub, y también, poder acceder al formulario de registro.
+* El formulario de registro también ha recibido un cambio de versión, ya que su interfaz es renovada aplicando los colores que se van a usar a lo largo de la página, y desde aquí, quien quiera registrarse podrá introducir sus datos y se le enviará un correo electrónico a la dirección que ha escrito, y tras verificarla, podrá iniciar sesión como usuario de la página.
+* La página de bienvenida para el usuario que haya podido iniciar sesión correctamente también tiene una interfaz nueva, en este caso habrá una barra de navegación que permitirá navegar por las votaciones tanto públicas como privadas, así como la posibilidad de hacer logout. A parte de la barra de navegación (que persistirá en toda la aplicación), también aparecerá un mensaje de bienvenida para saludar al usuario que haya iniciado sesión y un botón que le permitirá acceder a las funcionalidades de administrador.
+* También se han incluido vistas a las votaciones tanto públicas como privadas, comprobando antes de acceder a la votación si este usuario se ha logeado o no y si esta incluido o no en el censo de la propia votación.
+* Dentro de la votación, se podrá ver tanto el título de la votación, como la descripción de la misma, y si iniciaste sesión, se podrán seleccionar las opciones para votar, y en caso de que no se esté logeado, aparecerá una pequeña pantalla de login.
+* También hemos implementado un bot de Discord, el cual podrá listar todas las votaciones (tanto públicas cómo privadas) que dicho usuario tenga acceso y podrá obtener una en concreto para poder votar mediante el envío de un emoji hacia dicho bot.
+
+Estas funcionalidades han sido todas las implementadas en el código final por el grupo Rota-2, que ya se explicarán en mayor detalle en los siguientes apartados a posteriori.
 
 
 ## Descripción del sistema (1.500 palabras aproximadamente)
