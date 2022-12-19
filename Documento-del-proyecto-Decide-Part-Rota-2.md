@@ -141,7 +141,7 @@ Tras esto los cambios son enviados a la rama main  generando la específica Pull
 Una vez todas las funcionalidades se añadan a develop una última Pull Request se abrirá, siendo esta para pasar el incremento total de develop a main del fork principal. Si esta pasa todas las revisión por partes de miembros de todos los grupos y se acepta. Se lanzará una workflow de Github Actions nuevo que automáticamente creará la imagen de despliegue en Docker. La cual se puede descargar y utilizar para desplegar la aplicación en local.
 
 
-## Entorno de desarrollo (800 palabras aproximadamente)
+## Entorno de desarrollo
 Entrando en el tema del entorno de desarrollo del proyecto, en primer lugar, cabe decir que todos y cada uno de los integrantes del grupo hemos usado el mismo entorno de desarrollo ya que, obviamente, hemos contribuido a la misma aplicación, por tanto tenemos que disponer de todas las herramientas para poder ejecutar correctamente el proyecto.
 Todos los miembros del equipo hemos usado Visual Studio Code, ya que, aparte de ser el IDE recomendado por la asignatura, es en el que más cómodo trabajamos cada uno.
 
