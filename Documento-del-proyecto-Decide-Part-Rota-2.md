@@ -21,6 +21,7 @@ Git fame de Alejandro Manuel Gestoso Torres (Alejandro Gestoso):
 
 Git fame de Pablo José Robledo Campa (Pablo José Robledo Campa y Pablo Jose Robledo Campa ):
 ![Git fame robledo](https://user-images.githubusercontent.com/72874297/208321547-44aabf57-f1a6-469a-acf0-3f4c7cd79d63.jpg)
+
 A este compañero hay que reducirle 80 líneas de código (en la tabla presentada ya se le han quitado) debido a que el usuario experimentó un problema mergeando código con un compañero de otro subgrupo de Rota, así que tuvo que resubirlas manualmente él, pero la autoría de esas líneas le pertenece a ese otro compañero.
 
 Git fame de Pablo Aurelio Sánchez Valenzuela (Pablosancval):
@@ -41,7 +42,7 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 * Decide-Part-Rota-2: Aplicado react, js y css a toda la página, testing en selenium, bot de discord para votaciones.
 * Decide-Part-Rota-3: Creado un servicio de autenticación en la página y la posibilidad de logearte con google, facebook y github.
 
-# Resumen ejecutivo (800 palabras aproximadamente)
+# Resumen ejecutivo
 En este proyecto se ha decidido trabajar en la mejora de la plataforma de votaciones decide junto con un par de grupos, formando el grupo Decide-Part-Rota. Este proyecto se trata de forma modular, es decir, que cada grupo se encarga de un módulo diferente que tendrá de cohesionarse con los otros 2, siendo nosotros el grupo Decide-Part-rota-2, que sería el encargado del módulo de cabina de votaciones. Los otros grupos serían Decide-Part-rota-1, que se encargaría del módulo de Censo y Decide-Part-rota-3, que se encargarían del módulo de Autenticación.
 
 Nuestras tareas como módulo de Cabina consistieron en hacer un bot de Discord para poder votar en diversas votaciones mediante emojis y encargarnos de todo el apartado visual de la página, mediante tecnologías de React, JS y CSS.
@@ -66,9 +67,54 @@ Hablando un poco más en detalle sobre qué ha desarrollado este grupo en concre
 Estas funcionalidades han sido todas las implementadas en el código final por el grupo Rota-2, que ya se explicarán en mayor detalle en los siguientes apartados.
 
 
-## Descripción del sistema (1.500 palabras aproximadamente)
+## Descripción del sistema
 
-## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+## Visión global del proceso de desarrollo
+De cara al proceso de desarrollo, es de funcionaría de la siguiente manera. Uno de los subgrupos del Part desea que el Rota2 desarrolle una funcionalidad relacionada con la cabina. En este caso el miembro de este hipotético subgrupo debería de desplazarse hasta la pestaña de issues del fork principal de la organización. Una vez dentro éste deberá crear una issue siguiendo la plantilla propuesta para seguir dentro de la organización.
+
+		Título: RotaY-XXX (Siendo Y el subgrupo que inicia la issue XXX el número de issue que le corresponda)
+		Tags:
+			Tipo: Bug, Question, Enhancement
+			Prioridad: Low, Medium, Urgent
+		Descripción a utilizar atendiendo al tipo de Issue:
+			Tipo Bug:
+				Entorno en el que se provoca el error
+				Descripción del error
+				Pasos para replicar dicho error
+				Posibles soluciones a intentar (opcional)
+			Tipo Question:
+				Contexto de la pregunta
+				Enunciado de la pregunta
+			Tipo Enhancement:
+				Descripción de la nueva Funcionalidad
+				Módulos Afectados
+				Cambios introducidos
+
+Está Issue será vista por uno de los miembros del grupo de Rota2, y creará una réplica de la misma dentro del fork específico de Rota2, y añadiendo una tarjeta con la Issue asociada al Tablero Kanban bajo la columna de “To Do”. Tras esto la Issue se asigna a uno de los miembros del grupo y se crea una rama usando develop como base y utilizando el título de la Issue como nombre de la rama.
+
+Cuando el desarrollo de la tarea comience la tarjeta creada dentro del tablero de Kanban se pasará a la columna “In Progress”. Y cuando el encargado de la misma finalice la tarea y los test asociados a las mismas, realizará un commit de los cambios al repositorio utilizando la plantilla propuesta por la organización, siendo esta:
+
+		[type]: [description]
+		[optional body]
+		Tipos de [type]: Fix, feat, test
+		[description]: Resumen corto y útil sobre el trabajo realizado en el commit
+		[body]: Una descripción más en detalle de la nueva funcionalidad
+
+Una vez se suba el commit la configuración establecida de Github Actions realizará un trabajo para buildear el proyecto, otro para ejecutar los test desarrollados y uno último para analizar el código mediante el uso de Codacy. Si el todos los trabajos se finalizan satisfactoriamente entonces se desplazará la tarjeta de la tarea de la columna “In Progress” a la columna “In Review” dentro del Tablero Kanban y el desarrollador asociado creará un Pull Request para mover los incrementos desarrollados a la rama de develop. La Pull Request creada deberá de ajustarse a la plantilla establecida como estándar:
+
+		Título: Rota2-ZZZ (ZZZ es el número de la pr)
+		Descripción: 
+			Descripción de la funcionalidad implementada
+			Resumen de los cambios introducidos y el impacto que pueda tener en otros módulos
+			Listado de los cambios introducidos
+			Notas Adicionales (Opcional)
+
+Esta Pull Request será revisada por parte de otro miembro del equipo de desarrollo, comprobando no solo que Github Actions haya realizado el los trabajos correctamente, sino que también probará a mano la funcionalidad implementada. Si todo es correcto, la tarjeta de la actividad asociado se moverá de la columna “In Review” a la columna  “Done”, la Pull Request se acepta y los cambios se añaden a develop
+
+Tras esto los cambios son enviados a la rama main  generando la específica Pull Request necesaria y cuando esta se acepte tras la revisión y sus cambios se encuentren en main. Podremos crear nuevamente una Pull Request en esta ocasión para la rama develop del Fork Principal de la organización. Esta Pull Request se revisará por parte de miembros de los otros dos Parts y si pasa tanto los trabajos de Github Actions como el revisión sus cambios, se añaden los cambios a la rama.
+
+Una vez todas las funcionalidades se añadan a develop una última Pull Request se abrirá, siendo esta para pasar el incremento total de develop a main del fork principal. Si esta pasa todas las revisión por partes de miembros de todos los grupos y se acepta. Se lanzará una workflow de Github Actions nuevo que automáticamente creará la imagen de despliegue en Docker. La cual se puede descargar y utilizar para desplegar la aplicación en local.
+
 
 ## Entorno de desarrollo (800 palabras aproximadamente)
 Entrando en el tema del entorno de desarrollo del proyecto, en primer lugar, cabe decir que todos y cada uno de los integrantes del grupo hemos usado el mismo entorno de desarrollo ya que, obviamente, hemos contribuido a la misma aplicación, por tanto tenemos que disponer de todas las herramientas para poder ejecutar correctamente el proyecto.
@@ -144,7 +190,7 @@ En el caso de que se quiera introducir un cambio en el proyecto debemos seguir l
 
 10. Creación de una Pull Request para la rama develop del fork principal siguiendo la plantilla descrita en el paso 6
 
-11. Comprobación de los cambios introducidos por miembros de los otros subgrupos	 y Posterior rechazo o aceptación
+11. Comprobación de los cambios introducidos por miembros de los otros subgrupos y Posterior rechazo o aceptación
 
 12. Creación de una Pull Request para trasladar los cambios de la rama develop a la rama principal (main) del fork principal
 
