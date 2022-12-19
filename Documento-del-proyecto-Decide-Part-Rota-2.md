@@ -16,22 +16,22 @@ Git fame de develop:
 
 Ahora procedo a subir las imágenes de gitfame para cada miembro de grupo, utilizando la última rama en la que han trabajado, para así se pueda ver sus líneas de código:
 
-Git fame de Alejandro Gestoso:
+Git fame de Alejandro Manuel Gestoso Torres (Alejandro Gestoso):
 ![Git fame alex](https://user-images.githubusercontent.com/72874297/208321448-47e75d69-f045-44ad-a05c-19995cd5a2a4.jpg)
 
-Git fame de Jaime Stockwell:
-![Git fame james](https://user-images.githubusercontent.com/72874297/208321491-b0a4f1c6-424c-419f-bd82-5b0555e10cbf.jpg)
-
-Git fame de Pablo Robledo:
+Git fame de Pablo José Robledo Campa (Pablo José Robledo Campa y Pablo Jose Robledo Campa ):
 ![Git fame robledo](https://user-images.githubusercontent.com/72874297/208321547-44aabf57-f1a6-469a-acf0-3f4c7cd79d63.jpg)
 
-Git fame de Pablo Sánchez:
+Git fame de Pablo Aurelio Sánchez Valenzuela (Pablosancval y ):
 ![Git fame pablo](https://user-images.githubusercontent.com/72874297/208321507-2e2a9ecb-8ecf-4612-a544-8f830c901652.jpg)
 
-Git fame de Francisco Vázquez:
+Git fame de Jaime Stockwell Mendoza (jstockwell y James Stockwell Mendoza):
+![Git fame james](https://user-images.githubusercontent.com/72874297/208321491-b0a4f1c6-424c-419f-bd82-5b0555e10cbf.jpg)
+
+Git fame de Francisco Javier Vázquez Monge (javiervaz01 y Francisco Javier Vázquez Monge):
 ![Git fame vazquez](https://user-images.githubusercontent.com/72874297/208321582-de28e741-6795-404b-8856-23c11ec4d634.jpg)
 
-*En cada git fame salvo en el de Alejandro Gestoso, en el resto de compañeros pueden aparecer con varios nombres, por ejemplo, su nombre y su uvus y cosas del estilo.
+*En cada git fame salvo en el de Alejandro Gestoso, en el resto de compañeros pueden aparecer con varios nombres, por ejemplo, su nombre y su uvus y cosas del estilo. Se puede ver entre paréntesis los diferentes nombres que han usado.
 
 
 # Integración con otros equipos
